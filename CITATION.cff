@@ -10,7 +10,7 @@ authors:
 url: https://github.com/DaveEdge1/presto-graphem
 references:
 - type: article
-  title: 'Statistical paleoclimate reconstructions via Markov random fields'
+  title: Statistical paleoclimate reconstructions via Markov random fields
   authors:
   - family-names: Guillot
     given-names: Dominique
@@ -18,7 +18,7 @@ references:
     given-names: Bala
   - family-names: Emile-Geay
     given-names: Julien
-  journal: 'The Annals of Applied Statistics'
+  journal: The Annals of Applied Statistics
   volume: 9
   issue: 1
   start: 324
@@ -43,7 +43,7 @@ references:
     given-names: R.
   - family-names: Perkins
     given-names: W. A.
-  journal: 'Geoscientific Model Development'
+  journal: Geoscientific Model Development
   volume: 17
   issue: 8
   start: 3409
