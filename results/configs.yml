@@ -1,0 +1,67 @@
+presto_config:
+  annualize_proxydb_months:
+    value: '[nan]'
+  annualize_proxydb_ptypes:
+    value: '[''coral'']'
+  calib_period:
+    value: '[1901, 2000]'
+  compress_params.zlib:
+    value: 'True'
+  cutoff_radius:
+    value: '1500'
+  filter_proxydb_args:
+    value: '[]'
+  filter_proxydb_kwargs.by:
+    value: ptype
+  filter_proxydb_kwargs.keys:
+    value: '[''coral'']'
+  graph_method:
+    value: hybrid
+  obs_annualize_months:
+    value: '[nan]'
+  obs_anom_period:
+    value: '[1951, 1980]'
+  obs_lat_max:
+    value: '20'
+  obs_lat_min:
+    value: '-20'
+  obs_lat_name:
+    value: lat
+  obs_lon_max:
+    value: '260'
+  obs_lon_min:
+    value: '150'
+  obs_lon_name:
+    value: lon
+  obs_path.tas:
+    value: /app/reference_data/gistemp1200_GHCNv4_ERSSTv5.nc
+  obs_regrid_nlat:
+    value: '42'
+  obs_regrid_nlon:
+    value: '63'
+  obs_rename_dict.tas:
+    value: tempanomaly
+  obs_time_name:
+    value: time
+  output_indices:
+    value: '[''gm'', ''nhm'', ''shm'', ''nino3.4'']'
+  proxydb_center_ref_period:
+    value: '[1901, 2000]'
+  proxydb_path:
+    value: /tmp/proxydb_cfr.pkl
+  recon_period:
+    value: '[1871, 2000]'
+  recon_timescale:
+    value: '1'
+  save_dirpath:
+    value: /results
+  save_filename:
+    value: job_r01_recon.nc
+  sp_FF:
+    value: '3'
+  sp_FP:
+    value: '4'
+  sp_PP:
+    value: '3'
+  uniform_pdb:
+    value: 'True'
